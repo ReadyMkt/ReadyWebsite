@@ -53,7 +53,7 @@ exports.handler = async (event) => {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: 'Ready Marketing <noreply@readymkt.mx>',
+        from: 'Ready Marketing <noreply@web.readymkt.mx>',
         to: ['crivera@readymkt.mx'],
         reply_to: email,
         subject: `Nuevo contacto: ${nombre} — ${empresa}`,
